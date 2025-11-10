@@ -4,7 +4,7 @@ if len(sys.argy)==3:
         script_name - sys,argv[0]
         name = sys.argv[1]
         rollno=sys.argv[2]
-  print("user provided input vlaues:")
+        print("user provided input vlaues:")
 else:
    script_name=sys.argv[0]
    name="chitra"
